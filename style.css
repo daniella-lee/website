@@ -22,3 +22,6 @@ body {
     background-color: #c4a5ff;
     color: rgb(88, 0, 0);
 }
+#para1{
+  display: none;  
+}
