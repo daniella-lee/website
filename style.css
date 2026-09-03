@@ -25,3 +25,7 @@ body {
 #para1{
   display: none;  
 }
+p{
+    margin-left: 5px;
+    text-align: justify;
+}
